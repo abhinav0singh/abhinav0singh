@@ -68,7 +68,7 @@ TaxSaathi makes the FY 2026–27 rebate wall visible instead of hiding it behind
 
 <a href="https://main.d20j0nwiyvjjou.amplifyapp.com/"><strong>Live site ↗</strong></a> · <a href="https://github.com/abhinav0singh/taxsaathi">Read the build ↗</a>
 
-<img src="https://raw.githubusercontent.com/abhinav0singh/abhinav-portfolio/main/public/projects/taxsaathi.png" width="100%" alt="TaxSaathi interface" />
+<img src="assets/taxsaathi-flow.svg" width="100%" alt="TaxSaathi calculation flow" />
 
 ### 03 · RailCache — crossing intelligence
 
@@ -78,7 +78,7 @@ RailCache is a map-first frontend for predicting railway-crossing disruptions, s
 
 <a href="https://rcip-frontend.vercel.app"><strong>Open the live demo ↗</strong></a> · <a href="https://github.com/abhinav0singh/rcip-frontend">Read the build ↗</a>
 
-<img src="https://raw.githubusercontent.com/abhinav0singh/abhinav-portfolio/main/public/projects/railcache.png" width="100%" alt="RailCache crossing intelligence interface" />
+<img src="assets/railcache-network.svg" width="100%" alt="RailCache crossing intelligence network" />
 
 ### 04 · TitanServer — performance you can explain
 
