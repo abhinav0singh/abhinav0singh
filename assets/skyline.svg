@@ -644,9 +644,9 @@
 <polygon points="475.8,300.8 484.4,305.1 484.4,291.1 475.8,286.8" fill="#072218"/>
 <polygon points="484.4,305.1 493.0,300.8 493.0,286.8 484.4,291.1" fill="#0A3122"/>
 <polygon points="484.4,282.5 493.0,286.8 484.4,291.1 475.8,286.8" fill="#56786B"/>
-<polygon points="493.0,300.8 501.6,305.1 501.6,287.2 493.0,282.9" fill="#08281B"/>
-<polygon points="501.6,305.1 510.2,300.8 510.2,282.9 501.6,287.2" fill="#0C3827"/>
-<polygon points="501.6,278.6 510.2,282.9 501.6,287.2 493.0,282.9" fill="#577F6F"/>
+<polygon points="493.0,300.8 501.6,305.1 501.6,285.6 493.0,281.3" fill="#092A1D"/>
+<polygon points="501.6,305.1 510.2,300.8 510.2,281.3 501.6,285.6" fill="#0D3C29"/>
+<polygon points="501.6,277.0 510.2,281.3 501.6,285.6 493.0,281.3" fill="#588371"/>
 <polygon points="450.0,305.1 458.6,309.4 458.6,295.4 450.0,291.1" fill="#072218"/>
 <polygon points="458.6,309.4 467.2,305.1 467.2,291.1 458.6,295.4" fill="#0A3122"/>
 <polygon points="458.6,286.8 467.2,291.1 458.6,295.4 450.0,291.1" fill="#56786B"/>
@@ -660,10 +660,10 @@
 <g>
  <rect x="282.0" y="6" width="268" height="122" rx="12" fill="#0A1120" stroke="#1E2C46" stroke-width="1"/>
  <text x="300.0" y="32" font-size="12" letter-spacing="1.6" fill="#7C93B8">CONTRIBUTIONS</text>
- <text x="300.0" y="64" font-size="25" font-weight="700" fill="#3DDC84">416</text>
+ <text x="300.0" y="64" font-size="25" font-weight="700" fill="#3DDC84">417</text>
  <text x="300.0" y="81" font-size="9" letter-spacing="0.6" fill="#7C93B8">TOTAL</text>
  <text x="300.0" y="96" font-size="9" fill="#4C6182">past year</text>
- <text x="390.0" y="64" font-size="25" font-weight="700" fill="#E6EDF6">11</text>
+ <text x="390.0" y="64" font-size="25" font-weight="700" fill="#E6EDF6">12</text>
  <text x="390.0" y="81" font-size="9" letter-spacing="0.6" fill="#7C93B8">THIS WEEK</text>
  <text x="390.0" y="96" font-size="9" fill="#4C6182">Dec 16</text>
  <text x="480.0" y="64" font-size="25" font-weight="700" fill="#E6EDF6">51</text>
