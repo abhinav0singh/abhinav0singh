@@ -1,126 +1,133 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6D28D9&height=230&section=header&text=Hi%2C%20I%27m%20Abhinav%20%F0%9F%91%8B&fontSize=42&fontColor=F8FAFC&fontAlignY=36&desc=Backend%20Engineer%20who%20obsesses%20over%20what%20happens%20when%20things%20fail&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+<img src="assets/butterfly-network.svg" width="100%" alt="Abhinav Singh — systems in motion" />
 
-<a href="https://github.com/abhinav0singh">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Concurrent+systems+%7C+Distributed+backends;13.8x+throughput%2C+one+keep-alive+header+at+a+time;Modelling+money+as+an+immutable+ledger;Probably+staring+at+a+p99+graph+right+now" alt="Typing SVG" />
-</a>
+# Abhinav Singh
+
+### Backend & systems engineer · accessible product builder · MIT Bengaluru
+
+I build software for the moment after the happy path disappears: retries, timeouts, noisy data, slow networks, and people who use products differently.
+
+<a href="https://abhinav-portfolio-drab.vercel.app"><strong>Open the portfolio ↗</strong></a> ·
+<a href="https://www.linkedin.com/in/abhinav-singh-007-india/">LinkedIn ↗</a> ·
+<a href="mailto:abhinavsingh0176@gmail.com">Email ↗</a>
 
 </div>
 
-<br/>
+<br />
 
-## `$ whoami`
+## A little about me
+
+I’m an Information Technology student at Manipal Institute of Technology, Bengaluru, graduating in 2028 with an **8.64/10 CGPA**. My work sits where systems, interfaces, and responsible AI meet.
+
+The thread through my projects is simple: make the important state visible, make failure honest, and make the interface usable by more people.
 
 <table>
 <tr>
-<td width="150" valign="top" align="center">
-  <img src="assets/avatar.png" width="130" alt="Abhinav Singh"/>
+<td width="33%" valign="top">
+
+### Systems
+
+Concurrent C++ servers, HTTP/1.1, thread pools, keep-alive, LRU caching, profiling, and measured performance.
+
 </td>
-<td valign="top">
+<td width="33%" valign="top">
 
-<pre>
-abhinav@backend:~$ cat about.md
+### Accessible products
 
-Pre-final year IT student who cares more about what happens
-when things go wrong than when they go right.
+Semantic HTML, WCAG 2.2 AA, WAI-ARIA, keyboard/focus management, reduced motion, multilingual markup, and screen-reader-friendly state changes.
 
-Two projects anchor most of what I do:
-  → TitanServer      concurrent C++ server framework
-  → Banking Ledger    payments backend, immutable double-entry ledger
+</td>
+<td width="33%" valign="top">
 
-Also spend time on quant modelling, ML, and competitive programming.
-</pre>
+### AI workflows
 
-🎓&nbsp;&nbsp;Manipal Institute of Technology, Bengaluru — CGPA 8.52/10<br/>
-📜&nbsp;&nbsp;Certified in Data Analysis, HKUST<br/>
-🏆&nbsp;&nbsp;300+ DSA problems solved · 150+ on LeetCode
+Amazon Bedrock, Gemini, Amazon Polly, prompt engineering, fallback paths, and multi-agent tool use with observable reasoning.
 
 </td>
 </tr>
 </table>
 
----
+## The four projects to start with
 
-## `$ tech --stack`
+### 01 · Sahara — accessible rider safety
 
-**Languages**
-<br/>
-![C++](https://img.shields.io/badge/C%2B%2B-0B1120?style=flat-square&logo=cplusplus&logoColor=00599C)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1120?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-0B1120?style=flat-square&logo=python&logoColor=3776AB)
-![SQL](https://img.shields.io/badge/SQL-0B1120?style=flat-square&logo=postgresql&logoColor=4169E1)
+**Next.js · TypeScript · Tailwind · AWS · Step Functions · Lambda · Polly**
 
-**Backend & Runtime**
-<br/>
-![Node.js](https://img.shields.io/badge/Node.js-0B1120?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-0B1120?style=flat-square&logo=express&logoColor=FFFFFF)
-![CMake](https://img.shields.io/badge/CMake-0B1120?style=flat-square&logo=cmake&logoColor=064F8C)
+Extreme heat is not just a warning problem. Sahara connects risk detection to bilingual rider guidance, audio support, safe reassignment, and supervisor follow-up. The UI treats accessibility as part of the system: `aria-live`, `role="status"`, `:focus-visible`, reduced motion, and `lang`-aware strings.
 
-**Data & Infra**
-<br/>
-![MongoDB](https://img.shields.io/badge/MongoDB-0B1120?style=flat-square&logo=mongodb&logoColor=47A248)
-![Docker](https://img.shields.io/badge/Docker-0B1120?style=flat-square&logo=docker&logoColor=2496ED)
-![Git](https://img.shields.io/badge/Git-0B1120?style=flat-square&logo=git&logoColor=F05032)
-![Linux](https://img.shields.io/badge/Linux-0B1120?style=flat-square&logo=linux&logoColor=FCC624)
+<a href="https://main.d6hf0wv24qbik.amplifyapp.com"><strong>Live application ↗</strong></a> · <a href="https://main.d6hf0wv24qbik.amplifyapp.com/#walkthrough">No-login walkthrough ↗</a>
 
----
+<img src="https://raw.githubusercontent.com/abhinav0singh/Sahara/main/docs/assets/sahara-story.svg" width="100%" alt="Sahara turns heat risk into rider guidance, protected delivery, and supervisor follow-up" />
 
-## 🚀 Featured builds
+### 02 · TaxSaathi — an accessible AI tax calculator
 
-### ⚡ [TitanServer](https://github.com/abhinav0singh/TitanServer)
-Concurrent C++ server framework — `C++17` `std::thread` `CMake`
+**HTML · CSS · JavaScript · Amazon Bedrock · AWS SAM**
 
-- Fixed a socket shutdown bug causing ~50% request failures — error rate to zero across 228k requests
-- Diagnosed TIME_WAIT exhaustion, added keep-alive: **3,084 → 42,558 req/s (13.8×)**, p99 **6,691ms → 15ms**
-- Traced a logging bottleneck to a mutex-guarded flush; gated it behind an atomic check for **11.5×** on static serving
+TaxSaathi makes the FY 2026–27 rebate wall visible instead of hiding it behind one number. Deterministic tax calculation stays separate from Bedrock parsing and explanation, with a graceful non-AI fallback and **79 automated checks**. Inputs are labelled, errors are announced, and results are exposed through live regions.
 
-### 🏦 [Banking Ledger](https://github.com/abhinav0singh/BankingTransactionSystem)
-RESTful payments backend — `Node.js` `Express` `MongoDB` `JWT`
+<a href="https://main.d20j0nwiyvjjou.amplifyapp.com/"><strong>Live site ↗</strong></a> · <a href="https://github.com/abhinav0singh/taxsaathi">Read the build ↗</a>
 
-- Modelled money as an **immutable double-entry ledger** — balances derived, never mutated, fully auditable
-- **Idempotency keys** so a retried or duplicated request returns the original result, never a double-charge
-- Multi-step transfers kept consistent with MongoDB sessions; JWT auth, bcrypt hashing, protected routes
+<img src="https://raw.githubusercontent.com/abhinav0singh/abhinav-portfolio/main/public/projects/taxsaathi.png" width="100%" alt="TaxSaathi interface" />
 
-Also shipped: [Monte Carlo VaR/CVaR](https://github.com/abhinav0singh/Monte-Carlo_VaR_CVaR) · [Bangalore House Price Prediction](https://github.com/abhinav0singh/Bangalore-house-Price-Prediction) · [java-visual-memory-trainer](https://github.com/abhinav0singh/java-visual-memory-trainer) · [→ browse all 31 repos](https://github.com/abhinav0singh?tab=repositories)
+### 03 · RailCache — crossing intelligence
 
----
+**Next.js · React · TypeScript · Mapbox GL · Deck.gl · Zustand**
 
+RailCache is a map-first frontend for predicting railway-crossing disruptions, surfacing alerts, and rerouting around the wait. The interesting part is not the map alone; it is the time-machine view that makes future network state understandable.
 
-## 🌆 A year in contributions
+<a href="https://rcip-frontend.vercel.app"><strong>Open the live demo ↗</strong></a> · <a href="https://github.com/abhinav0singh/rcip-frontend">Read the build ↗</a>
 
-<div align="center">
-<img src="assets/skyline.svg" width="100%" alt="3D contribution skyline"/>
-</div>
+<img src="https://raw.githubusercontent.com/abhinav0singh/abhinav-portfolio/main/public/projects/railcache.png" width="100%" alt="RailCache crossing intelligence interface" />
 
----
+### 04 · TitanServer — performance you can explain
 
-## 🤝 Let's connect
+**C++17 · Winsock · CMake · multithreading**
 
-<div align="center">
+An HTTP/1.1 server written from scratch. Load testing found the real bottlenecks: keep-alive moved throughput from **3,084 to 42,558 req/s (13.8×)** and reduced p99 latency from **6,691ms to 15ms**. A later logging fix reached **59,182 req/s** under the same benchmark setup.
 
-[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinav0singh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinav-singh-007-india/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/0eLVhF6Gzs/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinavsingh0176@gmail.com)
+<a href="https://github.com/abhinav0singh/TitanServer"><strong>Read the benchmark narrative ↗</strong></a>
 
-![Profile views](https://komarev.com/ghpvc/?username=abhinav0singh&color=6d28d9&style=flat-square&label=Profile+views)
+## Other systems worth opening
 
-</div>
+| Project | What it proves | Link |
+| --- | --- | --- |
+| **BankingTransactionSystem** | Immutable double-entry ledger, idempotent retries, MongoDB session consistency | [Source ↗](https://github.com/abhinav0singh/BankingTransactionSystem) |
+| **ScoutAgent** | Gemini-powered multi-agent football scouting with MongoDB and Streamlit tracing | [Source ↗](https://github.com/abhinav0singh/scout-agent) |
+| **Restaurant Reconciliation Agent** | Billing/KOT exports reconciled against Razorpay settlements with explainable mismatches | [Source ↗](https://github.com/abhinav0singh/Restaurant-Reconciliation-Agent) |
+| **LifeQuest** | A local-first Windows productivity overlay with quests, streaks, XP, and no telemetry | [Source ↗](https://github.com/abhinav0singh/solo-leveling-system-for-life) |
+| **Amazon ML Challenge 2026** | Entity resolution at 10M-record scale; 0.937 public leaderboard F0.5 | [Source ↗](https://github.com/abhinav0singh/amazon-ml-challenge-2026) |
 
 <details>
-<summary>⚙️ How this README stays alive</summary>
-<br/>
+<summary><strong>More experiments and learning builds</strong></summary>
+<br />
 
-Nothing here is a hand-edited static image. The pieces that update on their own:
-
-- **Stats · streak · top languages · trophies** — rendered on request by `github-readme-stats`, `github-readme-streak-stats`, and `github-profile-trophy`. No setup needed, they just read the public profile.
-- **Contribution snake** — a scheduled GitHub Action (`Platane/snk`) rebuilds it daily and pushes the SVGs to an `output` branch.
-- **3D skyline** — regenerated by its own existing workflow from the contribution calendar.
-- **Header / typing line** — `capsule-render` and `readme-typing-svg`, both stateless SVG generators, no GitHub API calls involved.
+[Monte Carlo VaR/CVaR](https://github.com/abhinav0singh/Monte-Carlo_VaR_CVaR) ·
+[Bangalore House Price Prediction](https://github.com/abhinav0singh/Bangalore-house-Price-Prediction) ·
+[DBMS Practice](https://github.com/abhinav0singh/DBMS_Prac) ·
+[Java Visual Memory Trainer](https://github.com/abhinav0singh/java-visual-memory-trainer) ·
+[Quantum Flux](https://github.com/abhinav0singh/quantum-flux) ·
+[Bloch Sphere](https://github.com/abhinav0singh/Bloch-Sphere)
 
 </details>
 
+## Toolkit
+
+`C++` `C++17` `JavaScript` `TypeScript` `Python` `Java` `SQL` · `Node.js` `Express` `REST` `MongoDB` `Next.js` `React` · `AWS Lambda` `Step Functions` `DynamoDB` `Cognito` `GitHub Actions` · `Bedrock` `Gemini` `Polly`
+
+## Signals
+
+- **350+** DSA problems solved, including **150+ on LeetCode**
+- **Education Lead**, Quantus — ran workshops and mentored junior students
+- **Amazon ML Challenge 2026:** 0.937 public leaderboard macro F0.5
+- Hackathons: AWS Hackathon, WeMakeDevs First Commit, Google ADK Hackathon
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6D28D9&height=110&section=footer" width="100%"/>
+
+<a href="https://github.com/abhinav0singh?tab=repositories">Browse the source field ↗</a>
+
+<br /><br />
+
+<sub>Built with curiosity, measured with evidence, and kept useful when things fail.</sub>
+
 </div>
