@@ -41,9 +41,9 @@ AI workflows. I care about measured performance and honest failure modes.
 
 ## `$ tech --stack`
 
-`C++` `C++17` `JavaScript` `TypeScript` `Python` `Java` `SQL`  
-`Node.js` `Express` `REST` `MongoDB` `Next.js` `React` `Tailwind`  
-`AWS Lambda` `Step Functions` `DynamoDB` `Cognito` `GitHub Actions`  
+`C++` `C++17` `JavaScript` `TypeScript` `Python` `Java` `SQL`<br/>
+`Node.js` `Express` `REST` `MongoDB` `Next.js` `React` `Tailwind`<br/>
+`AWS Lambda` `Step Functions` `DynamoDB` `Cognito` `GitHub Actions`<br/>
 `Amazon Bedrock` `Gemini` `Amazon Polly` `WCAG 2.2 AA` `WAI-ARIA`
 
 ---
